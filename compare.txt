@@ -1,0 +1,12 @@
+
+
+module comparetor( input [5:0] A,
+                   output eq59 
+
+    );
+    wire w1, w2;
+    
+    assign w1 = A[2] & ~ A[1];
+    assign w2 = w1 & A[0];
+    assign eq59 = w2;
+endmodule
